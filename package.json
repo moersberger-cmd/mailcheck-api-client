@@ -1,0 +1,39 @@
+{
+  "name": "mailcheck-api-client",
+  "version": "1.0.0",
+  "description": "Zero-dependency Python and JavaScript/ESM client for the MailCheck disposable email and alias detection JSON API.",
+  "type": "module",
+  "main": "./mailcheck.mjs",
+  "exports": {
+    ".": "./mailcheck.mjs"
+  },
+  "files": [
+    "mailcheck.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  },
+  "keywords": [
+    "disposable-email",
+    "temp-mail",
+    "wegwerfmail",
+    "email-validation",
+    "mailcheck",
+    "api-client"
+  ],
+  "author": "Marvin Mörsberger (MoersbergerIT) <kontakt@moersbergerit.de> (https://www.moersbergerit.de/)",
+  "license": "MIT",
+  "homepage": "https://mailcheck.moersbergerit.de/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moersberger-cmd/mailcheck-api-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moersberger-cmd/mailcheck-api-client/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
